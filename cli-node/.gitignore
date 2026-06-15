@@ -1,0 +1,10 @@
+# Ignorar variables de entorno con credenciales
+.env
+
+# Ignorar dependencias de Node
+node_modules/
+
+# Ignorar logs de error de npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Clima</title>
+    <!-- Importamos la fuente Outfit de Google Fonts para una tipografía premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Consulta del Clima</h1>
+            <p class="subtitle">Introduce el nombre de cualquier ciudad para obtener los datos meteorologicos en tiempo real.</p>
+        </header>
+
+        <section class="search-section">
+            <form id="search-form" class="search-form">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="Escribe una ciudad... (Ej: Madrid, Paris, Tokyo)" 
+                    required 
+                    autocomplete="off"
+                >
+                <button type="submit" id="search-btn">Buscar</button>
+            </form>
+        </section>
+
+        <!-- Contenedor donde se cargara el estado de carga, errores o resultados -->
+        <section id="result-container" class="result-container">
+            <div class="empty-state">
+                <p>Esperando consulta... Escribe una ciudad arriba para comenzar.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
